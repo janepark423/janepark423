@@ -18,6 +18,7 @@
 <g fill="#09294b" stroke="#57e9ff" stroke-width="3" opacity=".9"><circle cx="241" cy="185" r="6"/><circle cx="218" cy="263" r="6"/><circle cx="1166" cy="117" r="6"/><circle cx="1166" cy="142" r="6"/></g>
 <g transform="translate(1095 182)" fill="none" stroke="#75eaff" stroke-width="3" opacity=".72"><rect x="0" y="0" width="60" height="60" rx="6"/><path d="M9 -12v12m14 -12v12m14 -12v12m14 -12v12M9 60v12m14 -0v-12m14 0v12m14 -12v12M-12 9h12m-12 14h12m-12 14h12m-12 14h12m72 -42h12m-12 14h12m-12 14h12m-12 14h12"/></g>
 <text x="600" y="166" text-anchor="middle" fill="url(#title)" font-family="Arial,Helvetica,sans-serif" font-size="81" font-weight="800" letter-spacing="-2">Hi, I'm Jane</text>
+<text x="894" y="158" font-size="66" font-family="Segoe UI Emoji,Apple Color Emoji,Noto Color Emoji,sans-serif" aria-label="waving hand">👋</text>
 <text x="600" y="221" text-anchor="middle" fill="#f2ecff" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="500" letter-spacing="1.5">Firmware · Electronics · Motion Control</text>
 <text x="600" y="263" text-anchor="middle" fill="#a9f6ff" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="2.8">CODE  /  CIRCUIT  /  CAD  /  CREATE</text>
 </svg>
