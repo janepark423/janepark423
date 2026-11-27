@@ -65,6 +65,18 @@ Iterative experiments, measurements, and design refinement.
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=janepark423&bg_color=0D1117&color=34D399&line=22D3EE&point=F472B6&area=true&hide_border=true" alt="Live contribution activity graph" />
 
+## ☕ Support My Work
+
+If you enjoy my projects and engineering experiments, you can support my work here.
+
+<a href="https://buymeacoffee.com/lilajaypark" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20My%20Work-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Buy Me a Coffee — Support My Work" />
+</a>
+
+[buymeacoffee.com/lilajaypark](https://buymeacoffee.com/lilajaypark)
+
+---
+
 **Stay curious · Keep building · Make it work**
 
 [GitHub Profile](https://github.com/janepark423)
