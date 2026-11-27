@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/aurora-banner.png" width="100%" alt="Jane | Aurora Wave header" />
+<img src="assets/aurora-wave.svg" width="100%" alt="Jane | Aurora Wave header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1300&color=34D399&center=true&vCenter=true&width=790&height=64&lines=Embedded+Firmware+%26+Electronics;STM32+%7C+ESP32-S3+%7C+PCB+Design;Code.+Circuit.+Create.+Improve." alt="Typing animation" />
 
