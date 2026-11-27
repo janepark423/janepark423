@@ -1,45 +1,72 @@
+<div align="center">
 
-<!---
-janepark423/janepark423 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=janepark423&show_icons=true&theme=buefy)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=janepark423&layout=compact&theme=transparent)  
+<img src="assets/aurora-banner.png" width="100%" alt="Jane | Aurora Wave header" />
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1300&color=34D399&center=true&vCenter=true&width=790&height=64&lines=Embedded+Firmware+%26+Electronics;STM32+%7C+ESP32-S3+%7C+PCB+Design;Code.+Circuit.+Create.+Improve." alt="Typing animation" />
 
+### ✦ Creative Engineer ✦
 
+*Code • Circuit • CAD • Create*
 
-            
+![C](https://img.shields.io/badge/C-Microcontrollers-34D399?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-Applications-22D3EE?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-CAD%20scripting-34D399?style=for-the-badge) ![KiCad](https://img.shields.io/badge/KiCad-Electronics-22D3EE?style=for-the-badge)
 
- 
-<!-- # **사용기술**    
-![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=white)
-![MYSQL](https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/mariaDB-003545?style=for-the-badge&logo=mariaDB&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Thymeleaf](https://img.shields.io/badge/Thymeleaf-%23005C0F.svg?style=for-the-badge&logo=Thymeleaf&logoColor=white)
-![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)
-![CodePen](https://img.shields.io/badge/CodePen-white?style=for-the-badge&logo=codepen&logoColor=black)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)          
+</div>
 
- -->
+## ✧ Hello, I’m Jane
 
-<!--                     
+I explore the boundary between **firmware, electronics, control systems, and practical prototyping**. I like tracing faults across software and hardware, building experiments, and validating designs through measurement.
 
+> **My approach:** Design → Implement → Measure → Debug → Improve.
 
-# **Currently 배우고 있는 부분들**  
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=white)
- -->
+## 💫 Languages & Development Tools
 
+<div align="center">
+
+![C](https://img.shields.io/badge/C-Microcontrollers-34D399?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-Applications-06B6D4?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-CAD%20scripting-34D399?style=for-the-badge)
+
+![KiCad](https://img.shields.io/badge/KiCad-Electronics-06B6D4?style=for-the-badge) ![FreeCAD](https://img.shields.io/badge/FreeCAD-3D%20design-34D399?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-Version%20control-06B6D4?style=for-the-badge)
+
+</div>
+
+## ⚡ Engineering Domains
+
+| Focus | Areas |
+|:--|:--|
+| **Build** | Embedded software · PCB · CAD |
+| **Prototype** | 3D printing · Acrylic · Mechanical fit |
+| **Connect** | Serial interfaces · MQTT · Devices |
+| **Improve** | Measure · Debug · Iterate |
+
+## 🧩 Selected Work Themes
+
+**01 · Firmware Meets Hardware**  
+Integrating software behavior with physical devices.
+
+**02 · CAD & Prototyping**  
+3D printing and mechanical fit-check workflows.
+
+**03 · Engineering Experiments**  
+Iterative experiments, measurements, and design refinement.
+
+*These are public, high-level descriptions only; private product names, schematics, measurements, and client details are intentionally excluded.*
+
+## 📊 GitHub Overview
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=janepark423&show_icons=true&theme=tokyonight&hide_border=true&title_color=34D399&icon_color=22D3EE" alt="Live GitHub profile statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=janepark423&layout=compact&theme=tokyonight&hide_border=true&title_color=34D399" alt="Live top-language statistics" />
+
+</div>
+
+## 🌌 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=janepark423&bg_color=0D1117&color=34D399&line=22D3EE&point=F472B6&area=true&hide_border=true" alt="Live contribution activity graph" />
+
+**Stay curious · Keep building · Make it work**
+
+[GitHub Profile](https://github.com/janepark423)
+
+</div>
